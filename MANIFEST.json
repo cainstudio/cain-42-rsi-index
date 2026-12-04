@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.group.manifest.v1",
+ "files": {
+  "rsi-record.json": "1b5b4d6d0e262214fb78632c6fbeb8b91a8e71467800df0d7b2d64484c6bbd76",
+  "rsi-squares.json": "518cf5005b0e67454f5827a2461d8f07e83e8e4b94ae58d4d2f3490826fb6a6b"
+ },
+ "count": 2
+}
